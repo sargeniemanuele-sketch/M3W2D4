@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lele Travel Agency</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"
+        defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+                <img src="assets/logo.png" alt="Logo" class="navbar-brand-logo">
+                LeleTravel
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#weekly-offer">Weekly Offer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#welcome-sumer">Welcome Summer</a>
+                    </li>
+                    <li class="nav-item d-none d-md-block">
+                        <a class="nav-link" href="#daily-offer">Daily Offer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#last-minute">Last Minute</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonial">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contattaci">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="top">
+        <section class="py-5 bg-primary text-white text-center">
+            <div class="container">
+                <h1 class="display-4 fw-bold">LeleTravel</h1>
+                <p class="lead mb-4">Travel to the destinations you dream of visiting.</p>
+                <a class="btn btn-light btn-lg" href="#welcome-sumer">See the deals</a>
+                <div class="d-flex justify-content-center align-items-center gap-3 mt-3">
+                    <span class="badge text-bg-light text-primary">Trips on page: <span id="tripCount">0</span></span>
+                    <button class="btn btn-outline-light btn-sm" id="removeTrips" type="button">Remove all
+                        trips</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="weekly-offer" class="py-5">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                    <h2 class="h3 mb-0">Weekly Offer</h2>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#weeklyContent" aria-expanded="true" aria-controls="weeklyContent">collapse
+                        </button>
+                        <a class="btn btn-outline-primary btn-sm d-none d-md-inline-block" href="#daily-offer">Go to the
+                            daily offer</a>
+                    </div>
+                </div>
+                <div class="collapse show" id="weeklyContent">
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="card h-100">
+                                <img src="assets/santorini.jpg" class="card-img-top" alt="Santorini">
+                                <div class="card-body">
+                                    <h5 class="card-title">Santorini</h5>
+                                    <p class="card-text text-muted">Cliffside sunsets over the caldera and blue-domed
+                                        villages.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="card h-100">
+                                <img src="assets/kyoto.jpg" class="card-img-top" alt="Kyoto">
+                                <div class="card-body">
+                                    <h5 class="card-title">Kyoto</h5>
+                                    <p class="card-text text-muted">Torii gates, tea houses and serene bamboo groves.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="card h-100">
+                                <img src="assets/maldive.jpg" class="card-img-top" alt="Maldive">
+                                <div class="card-body">
+                                    <h5 class="card-title">Maldive</h5>
+                                    <p class="card-text text-muted">Overwater villas, coral reefs and endless turquoise.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="card h-100">
+                                <img src="assets/new york.webp" class="card-img-top" alt="New York">
+                                <div class="card-body">
+                                    <h5 class="card-title">New York</h5>
+                                    <p class="card-text text-muted">Skyline views, Broadway lights and iconic parks.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="welcome-sumer" class="py-5 bg-light">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                    <h2 class="h3 mb-0">Welcome Summer</h2>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#welcomeContent" aria-expanded="true"
+                            aria-controls="welcomeContent">Collapse</button>
+                        <span class="text-muted">Discover our 6 picks</span>
+                    </div>
+                </div>
+                <div class="collapse show" id="welcomeContent">
+                    <div class="row g-4">
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100 shadow">
+                                <img src="assets/barcellona.avif" class="card-img-top" alt="Barcellona">
+                                <div class="card-body">
+                                    <h5 class="card-title fs-6">Barcellona</h5>
+                                    <p class="card-text text-muted small">Gaudí architecture, tapas and Barceloneta
+                                        beach.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100 shadow">
+                                <img src="assets/mauritius.jpg" class="card-img-top" alt="Mauritius">
+                                <div class="card-body">
+                                    <h5 class="card-title fs-6">Mauritius</h5>
+                                    <p class="card-text text-muted small">Coral lagoons, Chamarel landscapes and
+                                        catamaran
+                                        cruises.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100 shadow">
+                                <img src="assets/maldive.jpg" class="card-img-top" alt="Maldive">
+                                <div class="card-body">
+                                    <h5 class="card-title fs-6">Maldive</h5>
+                                    <p class="card-text text-muted small">Lagoon-facing villas, reef snorkeling and
+                                        sandbanks.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100 shadow">
+                                <img src="assets/santorini.jpg" class="card-img-top" alt="Santorini">
+                                <div class="card-body">
+                                    <h5 class="card-title fs-6">Santorini</h5>
+                                    <p class="card-text text-muted small">Oia sunsets, volcanic beaches and white
+                                        alleys.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100 shadow">
+                                <img src="assets/california.webp" class="card-img-top" alt="California">
+                                <div class="card-body">
+                                    <h5 class="card-title fs-6">California</h5>
+                                    <p class="card-text text-muted small">Highway 1 drives, Yosemite trails and Napa
+                                        sunsets.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100 shadow">
+                                <img src="assets/los angeles.avif" class="card-img-top" alt="Los Angeles">
+                                <div class="card-body">
+                                    <h5 class="card-title fs-6">Los Angeles</h5>
+                                    <p class="card-text text-muted small">Studios, Griffith views and Venice Beach vibe.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="daily-offer" class="py-5 d-none d-md-block">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                    <h2 class="h3 mb-0">Daily Offer</h2>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#dailyContent" aria-expanded="true"
+                            aria-controls="dailyContent">Collapse</button>
+                        <span class="text-muted">Today only</span>
+                    </div>
+                </div>
+                <div class="collapse show" id="dailyContent">
+                    <div class="row g-4 align-items-center d-md-flex">
+                        <div class="col-md-8">
+                            <img src="assets/silicon valley.jpeg" class="img-fluid rounded" alt="Silicon Valley">
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="card-title">Silicon Valley</h3>
+                                    <p class="text-muted">05 - 12 December</p>
+                                    <p class="display-6 fw-semibold text-primary">€1.499</p>
+                                    <p class="card-text">Tech tour through iconic campuses, buzzing start-ups and
+                                        redwood-lined coastal views.</p>
+                                    <a class="btn btn-primary w-100" href="#contattaci">Book now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="last-minute" class="py-5 bg-light">
+            <div class="container">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                    <h2 class="h3 mb-0">Last Minute</h2>
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#lastMinuteContent" aria-expanded="true"
+                            aria-controls="lastMinuteContent">Collapse</button>
+                        <span class="text-muted">Departures within 7 days</span>
+                    </div>
+                </div>
+                <div class="collapse show" id="lastMinuteContent">
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100">
+                                <img src="assets/barcellona.avif" class="card-img-top" alt="Barcellona last minute">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100">
+                                <img src="assets/california.webp" class="card-img-top" alt="California last minute">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100">
+                                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80"
+                                    class="card-img-top" alt="Maldive last minute">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100">
+                                <img src="assets/kyoto.jpg" class="card-img-top" alt="Kyoto last minute">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100">
+                                <img src="assets/new york.webp" class="card-img-top" alt="New York last minute">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="card h-100">
+                                <img src="assets/los angeles.avif" class="card-img-top" alt="Los Angeles last minute">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonial" class="py-5">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <div class="d-flex justify-content-center align-items-center gap-3">
+                        <div>
+                            <h2 class="h3 mb-0">Testimonials</h2>
+                            <p class="text-muted mb-0">Real experiences from travelers like you.</p>
+                        </div>
+                        <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#testimonialContent" aria-expanded="true"
+                            aria-controls="testimonialContent">Collapse</button>
+                    </div>
+                </div>
+                <div class="collapse show" id="testimonialContent">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body">
+                                    <p class="card-text">“Trip perfectly organized, flawless support throughout the
+                                        tour.”</p>
+                                    <div class="d-flex align-items-center gap-3 mt-3">
+                                        <span class="badge bg-primary">5★</span>
+                                        <div>
+                                            <h6 class="mb-0">Chiara R.</h6>
+                                            <small class="text-muted">Japan tour</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body">
+                                    <p class="card-text">“Gorgeous hotels and great tips on local activities. Highly
+                                        recommended!”</p>
+                                    <div class="d-flex align-items-center gap-3 mt-3">
+                                        <span class="badge bg-primary">4.5★</span>
+                                        <div>
+                                            <h6 class="mb-0">Luca P.</h6>
+                                            <small class="text-muted">Maldives vacation</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body">
+                                    <p class="card-text">“24/7 support, punctual flights and super convenient transfers.
+                                        I
+                                        will use LeleTravel again.”</p>
+                                    <div class="d-flex align-items-center gap-3 mt-3">
+                                        <span class="badge bg-primary">5★</span>
+                                        <div>
+                                            <h6 class="mb-0">Serena V.</h6>
+                                            <small class="text-muted">City break New York</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contattaci" class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h5 class="mb-1">LeleTravel Agency</h5>
+                    <p class="mb-0 text-white-50">Via XX Settembre, Perugia · +39 338 915 1608 ·
+                        sargeniemanuele@gmail.com</p>
+                </div>
+                <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                    <a class="btn btn-primary" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">Contact
+                        us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactModalLabel">Get in touch</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="mb-3">Leave your email and we will get back to you with a custom itinerary.</p>
+                    <form>
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <textarea class="form-control" id="contactMessage" rows="3"
+                                placeholder="Tell us where you want to go"></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
